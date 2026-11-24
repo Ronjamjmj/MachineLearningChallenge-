@@ -1,0 +1,1 @@
+python src\predict.py --data-dir data --ckpt models\run_xx\best.pt --out outputs\Name1_Name2_Name3.csv  

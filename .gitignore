@@ -1,0 +1,12 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+
+# Project outputs and archives
+outputs/
+*.zip
+
+# Data artifacts
+*.pkl
+*.joblib
