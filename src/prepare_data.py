@@ -12,7 +12,7 @@ def main():
     args = ap.parse_args()
 
     out = Path(args.out); out.mkdir(parents=True, exist_ok=True)
-    ds = load_dataset('imdb')
+    ds = load_dataset('stanfordnlp/imdb')
     df_train = pd.DataFrame(ds['train']); df_test = pd.DataFrame(ds['test'])
     train_df, val_df = train_test_split(df_train, test_size=args.test_size, random_state=args.seed, stratify=df_train['label'])
 
